@@ -1,43 +1,40 @@
 # Hey, I'm Kai.
 
-Digital Media · Information Technology · Creative Development
+I'm a digital illustrator from Malaysia with a background
+in Digital Media Arts and a growing interest in technology.
 
-I'm a digital media graduate from Malaysia with a customer
-service background and an interest in practical technology.
+Outside of making art, I enjoy tinkering with computers,
+setting up servers, experimenting with software and finding
+ways to make everyday things work a little better.
 
-I explore technology by building, breaking, troubleshooting
-and documenting things.
+## Things I'm interested in
 
-## Areas of interest
-
-- Linux and system administration
-- Networking and self-hosted infrastructure
-- Scripting and workflow automation
+- Linux and self-hosting
+- Networking and system administration
+- Scripting and automation
 - Software and game development
-- Digital media and creative technology
+- Art and creative technology
 
-## My homelab
+## My little homelab
 
-| System | Environment | Purpose |
+| System | Hardware | Purpose |
 | --- | --- | --- |
-| AnalogHeart | macOS | Development workstation |
-| Quietdaemon | Debian Linux | Self-hosted infrastructure |
-| Ghostrelay | OpenWrt | Portable networking |
+| AnalogHeart | MacBook Air M1 | Development and creative work |
+| Quietdaemon | Raspberry Pi 400 | Personal server |
+| Ghostrelay | Cudy TR3000 | Portable networking |
 
 ## Currently learning
 
-- Linux administration and networking
+- Linux and networking
 - Python, Bash and SQL
 - Godot and GDScript
-- Software development fundamentals
 
-## Development philosophy
+## A little about this space
 
-**Human-led. AI-assisted. Independently tested.**
+This is where I keep track of my projects, experiments,
+things I've learned and problems I've managed to solve.
 
-I value understanding over shortcuts, documentation over
-guesswork, and practical experience over inflated claims.
+Some projects are useful, some are experimental,
+and some exist simply because I was curious.
 
----
-
-Building one project at a time, from Malaysia.
+Still figuring things out, one project at a time.
