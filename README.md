@@ -1,11 +1,11 @@
-# Hey, I'm Kai.
+# Hey there! I'm Kai.
 
 I'm a digital illustrator from Malaysia with a background
 in Digital Media Arts and a growing interest in technology.
 
 Outside of making art, I enjoy tinkering with computers,
 setting up servers, experimenting with software and finding
-ways to make everyday things work a little better.
+ways to make everyday things work a little better for me.
 
 ## Things I'm interested in
 
@@ -15,7 +15,7 @@ ways to make everyday things work a little better.
 - Software and game development
 - Art and creative technology
 
-## My little homelab
+## My homelab
 
 | System | Hardware | Purpose |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ ways to make everyday things work a little better.
 - Python, Bash and SQL
 - Godot and GDScript
 
-## A little about this space
+## Final Note
 
 This is where I keep track of my projects, experiments,
 things I've learned and problems I've managed to solve.
